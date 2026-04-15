@@ -33,8 +33,6 @@ I'm a developer in training with a hybrid profile: **Web Application Development
 
 </div>
 
-> 💡 **Note:** If you have screenshots or logos, you can add an image inside each card using `<img src="image-url.jpg" width="100%">` right before the title.
-
 ---
 
 ### 🛠️ Technologies & Tools
