@@ -10,17 +10,14 @@ I'm a developer in training with a hybrid profile: **Web Application Development
 
 <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
 
-<!-- Project card 1 -->
+<!-- Project card 1 (Weather App) -->
 <div style="border: 1px solid #ddd; border-radius: 12px; padding: 16px; width: 280px; background-color: #fff; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
   <h3 style="margin-top: 0;">Weather App</h3>
   <p style="color: #555;">A small web application using an API to check the weather. I created it for educational purposes to learn more about APIs and add more content to my GitHub.</p>
   <p>
-    <img src="[https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)" alt="JavaScript">
+    <img src="https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
   </p>
-  <p>
-    <a href="https://github.com/tuusuario/repo1" style="text-decoration: none;">🔗 View repository</a> &nbsp;|&nbsp;
-    <a href="https://demo1.com" style="text-decoration: none;">🌐 Demo</a>
-  </p>
+  <!-- Enlaces eliminados para que añadas el repositorio manualmente -->
 </div>
 
 <!-- Project card 2 -->
@@ -29,10 +26,6 @@ I'm a developer in training with a hybrid profile: **Web Application Development
   <p style="color: #555;">A recipe web application currently in development to improve my API skills. It also includes a small half-built ChatBot with AI for learning purposes, to help me understand how to work with AI.</p>
   <p>
     <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js">
-  </p>
-  <p>
-    <a href="https://github.com/tuusuario/repo2">🔗 View repository</a> &nbsp;|&nbsp;
-    <a href="https://demo2.com">🌐 Demo</a>
   </p>
 </div>
 
